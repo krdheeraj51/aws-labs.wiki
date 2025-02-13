@@ -2,7 +2,7 @@
 
 CloudFormation drift detection helps you identify whether the actual configuration of your stack resources differs from the expected configuration defined in your CloudFormation template. This is useful for ensuring that your infrastructure remains consistent and compliant with your desired state.
 
-##Key Points:
+## Key Points:
 
 ### Drift Detection:
 
