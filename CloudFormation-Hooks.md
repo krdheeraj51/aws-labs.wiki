@@ -8,7 +8,7 @@ AWS CloudFormation Hooks are a feature that allows you to ensure that your Cloud
 
 - Guard Hook: Evaluates resources using an AWS CloudFormation Guard rule.
 - Lambda Hook: Forwards requests for resource evaluation to an AWS Lambda function.
-- Custom Hook: Uses a custom Hook handler that you manually develop1.
+- Custom Hook: Uses a custom Hook handler that you manually develop.
 
 ### Use Cases:
 
