@@ -21,7 +21,20 @@ Each assertion includes an Assert property and an optional AssertDescription.
 
 ### Intrinsic Functions:
 
-Rule-specific intrinsic functions are used to define rule conditions and assertions. These functions include Fn::And, Fn::Contains, Fn::EachMemberEquals, Fn::EachMemberIn, Fn::Equals, Fn::If, Fn::Not, Fn::Or, Fn::RefAll, Fn::ValueOf, and Fn::ValueOfAll12.
+Rule-specific intrinsic functions are used to define rule conditions and assertions. These functions include 
+
+- Fn::And 
+- Fn::Contains 
+- Fn::EachMemberEquals 
+- Fn::EachMemberIn 
+- Fn::Equals 
+- Fn::If 
+- Fn::Not 
+- Fn::Or 
+- Fn::RefAll 
+- Fn::ValueOf 
+- Fn::ValueOfAll12
+
 Example of Rules in a CloudFormation Template:
 
 ```
