@@ -33,7 +33,7 @@ Rule-specific intrinsic functions are used to define rule conditions and asserti
 - Fn::Or 
 - Fn::RefAll 
 - Fn::ValueOf 
-- Fn::ValueOfAll12
+- Fn::ValueOfAll
 
 Example of Rules in a CloudFormation Template:
 
