@@ -1,72 +1,92 @@
 Let's walk through setting up the AWS CDK environment for Python development. Follow these steps for a smooth configuration:
 
-## Installing and Configuring the AWS CLI (if not already done)
+## 1. Install Node.js
 
-If you haven't already installed and configured the AWS CLI, follow the instructions from the previous setup guide (the Windows or macOS/Linux instructions, as appropriate for your system). The AWS CLI is a prerequisite for the CDK, regardless of the language you choose.
+The AWS CDK requires Node.js to run. Follow these steps to install it:
 
-## Installing Python and pip (if not already done)
+- **Download and Install Node.js**:
+  - Go to the [Node.js official website](https://nodejs.org/).
+  - Download the LTS (Long Term Support) version suitable for your operating system.
+  - Follow the installation instructions provided on the website.
 
-1.  **Check Python Version:**
+- **Verify Node.js Installation**:
+```
+node --version
+npm --version
+```
+## 2. Install and Configure the AWS CLI (if not already done)
 
-    ```bash
-    python3 --version  # Or just 'python' on some systems
-    ```
+If you haven't already installed and configured the AWS CLI, follow these instructions:
 
-2.  **Check pip Version:**
+- **Download and Install AWS CLI**:
+- For Windows, macOS, or Linux, refer to the [AWS CLI installation guide](https://docs.aws.amazon.com/cli/latest/userguide/install-cliv2.html).
 
-    ```bash
-    pip3 --version  # Or just 'pip' on some systems
-    ```
+- **Configure AWS CLI**:
+After installation, configure your AWS credentials:
+```
+aws configure
+```
+Enter your AWS Access Key ID, Secret Access Key, region, and output format when prompted.
 
-    **Note:** If Python or pip are not installed, download and install them from [https://www.python.org/](https://www.python.org/) before proceeding.  Ensure you are using Python 3.6 or later.  pip is usually included with Python installations.
+## 3. Install Python and pip (if not already done)
 
-## Setting up a Virtual Environment (Recommended)
+1. **Check Python Version**:
+```
+python3 --version # Or just 'python' on some systems
+```
 
-It's highly recommended to use a virtual environment to manage your Python dependencies. This prevents conflicts between different projects.
+2. **Check pip Version**:
+```
+pip3 --version # Or just 'pip' on some systems
+```
 
-1.  **Create a Virtual Environment:**
+**Note:** If Python or pip are not installed, download and install them from [https://www.python.org/](https://www.python.org/) before proceeding. Ensure you are using Python 3.6 or later. pip is usually included with Python installations.
 
-    ```bash
-    python3 -m venv .venv  # Creates a virtual environment named '.venv'
-    ```
+## 4. Set Up a Virtual Environment (Recommended)
 
-2.  **Activate the Virtual Environment:**
+It's highly recommended to use a virtual environment to manage your Python dependencies.
 
-    *   **Linux/macOS:**
+1. **Create a Virtual Environment**:
+```
+python3 -m venv .venv # Creates a virtual environment named '.venv'
+```
 
-        ```bash
-        source .venv/bin/activate
-        ```
+2. **Activate the Virtual Environment**:
+- **Linux/macOS**:
+  ```
+  source .venv/bin/activate
+  ```
+- **Windows**:
+  ```
+  .venv\Scripts\activate
+  ```
 
-    *   **Windows:**
+You should see the virtual environment name (e.g., `.venv`) in your terminal prompt, indicating it's active.
 
-        ```bash
-        .venv\Scripts\activate
-        ```
+## 5. Install the AWS CDK Package (Python)
 
-    You should see the virtual environment name (e.g., `.venv`) in your terminal prompt, indicating it's active.
+1. **Install the AWS CDK package within the activated virtual environment**:
+```
+pip install aws-cdk-lib constructs
+```
 
-## Installing the AWS CDK Package (Python)
+2. **Verify the Installation of CDK CLI**:
+Install CDK globally using npm:
+```
+npm install -g aws-cdk
+```
+3. **Check CDK Version**:
+```
+cdk --version
+```
+This command should print the installed version of the CDK.
 
-1.  **Install the AWS CDK package *within the activated virtual environment*:**
+## 6. CDK Project Setup (Python)
 
-    ```bash
-    pip install aws-cdk-lib
-    ```
-
-2.  **Verify the Installation:**
-
-    ```bash
-    cdk --version
-    ```
-
-    This command should print the installed version of the CDK.
-
-## CDK Project Setup (Python)
-
-When you initialize a new CDK project, you'll specify Python as the language.  The CDK CLI will set up the necessary files and folders for you.
-
-```bash
-mkdir my-cdk-project  # Create a directory for your project (optional)
+When you initialize a new CDK project, you'll specify Python as the language. The CDK CLI will set up the necessary files and folders for you.
+```
+mkdir my-cdk-project # Create a directory for your project (optional)
 cd my-cdk-project
 cdk init app --language python
+```
+After running these commands, you will have a basic structure for your CDK application in Python.
