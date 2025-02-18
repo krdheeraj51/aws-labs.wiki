@@ -35,6 +35,11 @@ Before diving deeper into the AWS CDK, it's essential to understand its core ter
     1.  Passing the scope as the first argument.
     2.  Providing the logical ID of the construct as the second argument.
     3.  Setting the configuration properties (props) as the third argument.
+### CDK Four Step Process
+The CDK uses a four-step process to convert into a CloudFormation template: construct, prepare, validate, and synthesize. Since aspects are used during the second step, you need to understand how the first two steps are related.
+
+![image](https://github.com/user-attachments/assets/791e548e-3a30-478c-b4fe-155cfe9532bb)
+
 
 ## Relationships
 
