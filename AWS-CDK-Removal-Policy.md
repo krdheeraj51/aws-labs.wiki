@@ -47,3 +47,7 @@ const table = new dynamodb.Table(this, 'MyTable', {
 
 Understanding and effectively managing removal policies in AWS CDK is essential for maintaining control over your cloud resources and ensuring data integrity. By selecting the appropriate removal policy, developers can safeguard against unintended deletions and facilitate better resource management practices within their AWS environments.
 
+### **Resources**
+- https://docs.aws.amazon.com/cdk/api/v2/python/aws_cdk.aws_s3/BucketPolicyProps.html
+
+
