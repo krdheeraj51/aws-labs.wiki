@@ -27,18 +27,10 @@
 
 ---
 
-*   **VPC Creation:**  The code initializes a new VPC with public and private subnets.  `max_azs=2` ensures high availability by distributing resources across two Availability Zones.
-    *   **Security Group:** A security group named "MySecurityGroup" is created within the VPC, configured to allow outbound traffic and SSH access on port 22.
-    *   **User Data:** The script updates the package list, installs the Apache web server, and starts the service.
-    *   **EC2 Instance:**  The EC2 instance is created, specifying the instance type, machine image, VPC, security group, and user data.
-
-**Connecting to your EC2 Instance**
-    *   After deploying, connection details can be found in the AWS Console or via AWS CLI commands.
-    *   Use the AWS CLI to get instance information
-
-        ```bash
-        aws ec2 describe-instances --query 'Reservations[*].Instances[*].[InstanceId, InstanceType, State.Name, KeyName, PublicIpAddress, PublicDnsName]' --output table
-        ```
+**VPC Creation:**  The code initializes a new VPC with public and private subnets.  `max_azs=2` ensures high availability by distributing resources across two Availability Zones.
+ - **Security Group:** A security group named "MySecurityGroup" is created within the VPC, configured to allow outbound traffic and SSH access on port 22.
+- **User Data:** The script updates the package list, installs the Apache web server, and starts the service.
+- **EC2 Instance:**  The EC2 instance is created, specifying the instance type, machine image, VPC, security group, and user data.
 
 **Security Best Practices**
 
